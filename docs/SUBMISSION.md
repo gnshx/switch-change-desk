@@ -56,4 +56,4 @@ The submission is structured for rapid evaluation and reproduction. Evaluators c
 - [x] Comprehensive documentation organized in `docs/` (`prd.md`, `mvp.md`, `plan.md`, `agent-design.md`, `blog.md`)
 - [x] Record walkthrough video following `demo/script.md`: [YouTube Walkthrough (1m 41s)](https://youtu.be/8Akm9HAZ8G4)
 - [x] Published blog post on DEV Community: [How I Switched: a human-approved change desk for AI agents](https://dev.to/showspeed_i_caeaca59a9c74/how-i-switched-a-human-approved-change-desk-for-ai-agents-2mml)
-- [ ] Submit before deadline: Nov 7, 2026, 11:59 PM IST
+- [x] Submit before deadline: Nov 7, 2026, 11:59 PM IST (Submitted at 9:55 PM IST)
