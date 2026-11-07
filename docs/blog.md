@@ -61,6 +61,7 @@ Switch's addressing is configured to owner; I did not test it against a second u
 ## Try it
 
 - **Repository:** [https://github.com/gnshx/switch-change-desk](https://github.com/gnshx/switch-change-desk)
+- **Demo video:** [Watch the walkthrough on YouTube (1m 41s)](https://youtu.be/8Akm9HAZ8G4)
 - **Offline tests:** Clone the repo and run `make test` (21 regression tests, runs in about 2 seconds).
 - **Run in Switch:** Import `switch-change-desk.template.yaml` in Switch Console. **Setup note:** In the template dialog, ensure the `directory` parameter points to your clone (`/path/to/switch-change-desk`) so all agents and your terminal share the same working directory.
 

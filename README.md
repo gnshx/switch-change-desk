@@ -9,7 +9,7 @@
 Built for the **Switch Hackathon** (Track 1: Best Business Workflow; Side Track: Best Blog).  
 *Developed with Antigravity; tested live on Switch Console v0.40.1 with OpenCode runtime (nemotron-3.5-lightning-free).*
 
-- **Live Walkthrough Video:** `[VIDEO_LINK_PLACEHOLDER]` *(~2:45 walkthrough)*
+- **Live Walkthrough Video:** [YouTube Walkthrough (1m 41s)](https://youtu.be/8Akm9HAZ8G4) *(live Switch execution, tamper gate, automatic rollback, 21 tests)*
 - **Blog Post:** [How I Switched: a human-approved change desk for AI agents (DEV.to)](https://dev.to/showspeed_i_caeaca59a9c74/how-i-switched-a-human-approved-change-desk-for-ai-agents-2mml) *(#HowISwitch | local copy: [`docs/blog.md`](docs/blog.md))*
 - **Sanitized Live Run Evidence:** [`examples/evidence/live-run-CHG-20261104-001/`](examples/evidence/live-run-CHG-20261104-001/)
 
