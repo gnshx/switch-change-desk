@@ -22,3 +22,10 @@ evidence/*-DEMO-*/
 .env
 .env.*
 
+# Media & Screencasts
+*.mp4
+*.mov
+*.webm
+*.png
+
+
