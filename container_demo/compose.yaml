@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    environment:
+      APP_VERSION: ${APP_VERSION:-v1.0.0}
+    ports:
+      - "127.0.0.1:${APP_PORT:-58080}:8080"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: [/tmp]
+    pids_limit: 64

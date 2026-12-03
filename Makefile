@@ -10,7 +10,7 @@ SHELL := /usr/bin/env bash
 REPO_ROOT := $(shell pwd)
 CHANGE_ID ?= CHG-$(shell date +%Y%m%d)-001
 
-.PHONY: help check reset test demo-happy demo-tamper demo-rollback approve sim ci template lint-template clean
+.PHONY: help check reset test demo-happy demo-tamper demo-rollback demo-container approve sim ci template lint-template clean
 
 ## help: Print all available targets with descriptions (default)
 help:
@@ -31,6 +31,11 @@ reset:
 ## test: Run the 21-test policy gate regression suite (tools/test_gate.sh)
 test:
 	@bash $(REPO_ROOT)/tools/test_gate.sh
+
+## demo-container: Run isolated HTTP app, signed gate, replay and rollback integration
+demo-container:
+	@python3 $(REPO_ROOT)/tools/test_container_gate.py
+	@python3 $(REPO_ROOT)/tools/test_container_integration.py
 
 ## demo-happy: Run happy-path offline fixture demo (demo/run_happy_path.sh)
 demo-happy:
