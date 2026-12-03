@@ -1,5 +1,11 @@
 # Change Desk
 
+# JTP portfolio evaluation (3 December 2026)
+
+See [the audited container evaluation](docs/JTP_EVALUATION.md) for the real HTTP application, Ed25519 gate, rollback demo, tests and host-permission limitations. The original text-file Switch demonstration remains historical evidence; the new container path is an isolated local evaluation.
+
+For the real local HTTP deployment and verified rollback demo, run `make demo-container` with Docker available.
+
 > **Give every AI-assisted change a verifiable approval trail: request → plan → review → human approval → execution → health check. Make skipping a step impossible at the gate.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
